@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stem -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M50.3,51.5 L53.7,51.5 L53.7,69.2 L50.3,69.2 Z" />
+
+    <!-- Left leaf -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M51.8,56.5 C41.2,56.5 34.2,48.8 34.2,39.2 C44.6,39.2 51.8,45.8 51.8,56.5 Z" />
+
+    <!-- Right leaf -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M52.2,53.8 C52.2,42.5 60.0,35.2 70.2,35.6 C70.2,46.0 62.8,53.8 52.2,53.8 Z" />
+
+    <!-- Checkmark accent -->
+    <path
+        android:pathData="M62.5,67.5 L66.8,71.8 L75.0,63.2"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.8" />
+</vector>

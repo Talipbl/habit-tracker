@@ -1,0 +1,6 @@
+---
+description: Project rules pointer
+alwaysApply: true
+---
+All project rules live in AGENTS.md at the repository root. Read it first. Project knowledge
+is in docs/. Do not act against the rules in AGENTS.md.

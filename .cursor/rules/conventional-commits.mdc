@@ -1,0 +1,46 @@
+---
+description: Conventional Commits kuralları (commit mesajları)
+alwaysApply: true
+---
+
+# Conventional Commits
+
+Format: `<type>(optional-scope): <description>`
+
+- Description zorunlu, kısa, emir kipinde (İngilizce veya Türkçe tutarlı olsun; tercih: İngilizce)
+- Body ve footer isteğe bağlı
+- Breaking change: `type!:` veya footer’da `BREAKING CHANGE:`
+
+## İzinli type’lar
+
+| type | Ne zaman |
+|------|----------|
+| `feat` | Yeni özellik |
+| `fix` | Hata düzeltme |
+| `docs` | Sadece doküman |
+| `style` | Format/whitespace (anlam değişmez) |
+| `refactor` | Davranış değişmeyen yeniden yazım |
+| `perf` | Performans |
+| `test` | Test ekle/düzelt |
+| `build` | Gradle/bağımlılık |
+| `ci` | CI yapılandırması |
+| `chore` | Diğer bakım işleri |
+| `revert` | Önceki commit’i geri al |
+
+## Örnekler
+
+```text
+feat(today): show daily completion progress
+fix(reminders): reschedule alarm after reboot
+docs: add export notes to roadmap
+refactor(domain): simplify streak edge cases
+feat!: replace habit log schema
+```
+
+## Yapma
+
+```text
+❌ Updated stuff
+❌ fix bug
+❌ Feat: Add Widget
+```

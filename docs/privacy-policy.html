@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gizlilik Politikası / Privacy Policy — Alışkanlık Takibi</title>
+  <meta name="description" content="Alışkanlık Takibi (Habit Tracker) Android uygulaması için Gizlilik Politikası (TR/EN)." />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <style>
+    :root {
+      --bg: #f3f7f5;
+      --surface: #ffffff;
+      --text: #1a1f1c;
+      --muted: #5a6961;
+      --primary: #12b886;
+      --primary-deep: #0b8f6a;
+      --primary-soft: #d3f9e8;
+      --border: #d5e0da;
+      --shadow: 0 8px 24px rgba(15, 20, 18, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1412;
+        --surface: #1a211e;
+        --text: #e2e8e4;
+        --muted: #9aaba2;
+        --primary: #5ee0a8;
+        --primary-deep: #38c98e;
+        --primary-soft: #17362b;
+        --border: #2c3832;
+        --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      font-size: 0.92rem;
+    }
+    .nav-links a {
+      color: var(--primary-deep);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-deep);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.18rem;
+      color: var(--primary-deep);
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--primary-deep);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    .lang-panel.hidden { display: none; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="topbar">
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Ana Sayfa / Home</a>
+        <a href="./terms-of-service.html">Kullanım Koşulları / Terms of Service</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <article class="card">
+      <div id="lang-tr" class="lang-panel" lang="tr">
+        <span class="badge">Alışkanlık Takibi · Gizlilik Politikası</span>
+        <h1>Gizlilik Politikası</h1>
+        <p class="meta">
+          Son güncelleme: <strong>17 Aralık 2026</strong>
+        </p>
+
+        <p>
+          Bu Gizlilik Politikası, <strong>Alışkanlık Takibi</strong> (Habit Tracker) Android uygulamasını kullandığınızda verilerinizin nasıl saklandığını, işlendiğini ve korunduğunu açıklar.
+        </p>
+
+        <h2>1. Cihazda Yerel Olarak Saklanan Veriler</h2>
+        <p>
+          Alışkanlık Takibi varsayılan olarak <strong>çevrimdışı</strong> çalışır. Hesap oluşturmadan veya giriş yapmadan uygulamayı kullanabilirsiniz. Bu durumda aşağıdaki veriler yalnızca cihazınızda yerel olarak saklanır:
+        </p>
+        <ul>
+          <li>Alışkanlık adları, renkleri, ikonları, planlanan günleri, arşiv durumları ve hatırlatıcı saat/ses ayarları,</li>
+          <li>Günlük tamamlama kayıtları (check-in geçmişi), seri durumları, kupalar ve kurtarma jeton bakiyesi,</li>
+          <li>Tema, haftanın ilk günü, akşam seri uyarısı, ilk kurulum durumu ve günlük reklam sınırı sayaçları gibi uygulama tercihleri.</li>
+        </ul>
+        <p>
+          Android cihaz ayarlarınızda otomatik yedekleme açıksa, Android işletim sistemi kendi yedekleme mekanizması kapsamında uygulama verilerini Google yedekleme hesabınıza yedekleyebilir.
+        </p>
+
+        <h2>2. İsteğe Bağlı Google ile Giriş ve Bulut Senkronizasyonu</h2>
+        <p>
+          İsterseniz ilk kurulumda veya Ayarlar ekranından <strong>Google ile giriş</strong> yapabilirsiniz. Giriş yaptığınızda:
+        </p>
+        <ul>
+          <li>Kimlik doğrulama Google kimlik doğrulama hizmetleri üzerinden gerçekleştirilir. Hesap kimliğiniz, görünen adınız ve e-posta adresiniz yalnızca oturum açma ve hesap görünümü için kullanılır.</li>
+          <li>Alışkanlıklarınız, tamamlama kayıtlarınız, kupa/jeton durumunuz ve uygulama tercihleriniz cihazlar arası senkronizasyon amacıyla Google bulut altyapısında yalnızca kendi hesabınıza özel alanda saklanır.</li>
+          <li>Erişim kontrolleri, bu bulut verilerine yalnızca kimliği doğrulanmış ilgili kullanıcının erişmesine izin verir.</li>
+          <li>Çıkış yaptığınızda bulut senkronizasyonu durur; cihazınızdaki yerel veriler silinmeden kalır.</li>
+        </ul>
+
+        <h2>3. Reklamlar (Google AdMob)</h2>
+        <p>
+          Uygulamanın ücretsiz sunulabilmesi için <strong>Google AdMob</strong> üzerinden günlük sınırlı uygulama açılış ve seri kurtarma geçiş reklamları gösterilebilir.
+        </p>
+        <p>
+          Google AdMob ve reklam ortakları; reklam sunumu, sıklık kontrolü, sahtecilik önleme ve ölçümleme amacıyla reklam kimliği (Advertising ID), IP adresi, yaklaşık konum, cihaz bilgileri ve reklam etkileşim verilerini işleyebilir. Ayrıntılar için <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> ve <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Reklam Politikaları</a> sayfalarını inceleyebilirsiniz. Kişiselleştirilmiş reklam tercihlerinizi Android cihazınızın <em>Ayarlar → Google → Reklamlar</em> menüsünden yönetebilirsiniz.
+        </p>
+
+        <h2>4. Bildirimler ve Yerel Alarmlar</h2>
+        <p>
+          Alışkanlık hatırlatıcıları ve akşam seri uyarıları tamamen cihaz üzerinde yerel bildirim ve zamanlı alarm izinleriyle planlanır. Hatırlatıcılar için harici bir anlık bildirim sunucusu kullanılmaz.
+        </p>
+
+        <h2>5. Veri Paylaşımı</h2>
+        <p>
+          Kişisel verilerinizi üçüncü taraflara satmayız veya kiralamayız. Veriler yalnızca yukarıda belirtilen teknik altyapı sağlayıcıları (Google bulut servisleri ve Google AdMob) kapsamında, ilgili hizmetin çalışması için gerekli olduğu ölçüde işlenir.
+        </p>
+
+        <h2>6. Veri Saklama Süresi ve Silme Hakları</h2>
+        <ul>
+          <li><strong>Yerel veriler:</strong> Uygulama içinden alışkanlıkları silerek, Android uygulama verilerini temizleyerek veya uygulamayı kaldırarak cihazdaki verileri istediğiniz zaman silebilirsiniz.</li>
+          <li><strong>Bulut verileri:</strong> Google ile giriş yaptıysanız, bulut hesabınızın ve senkronize edilen verilerinizin silinmesini uygulamanın Google Play mağaza sayfasında yer alan geliştirici destek kanalı üzerinden talep edebilirsiniz. Doğrulanan talepler makul süre içinde (en geç 30 gün) işleme alınır.</li>
+        </ul>
+
+        <h2>7. Çocukların Gizliliği</h2>
+        <p>
+          Uygulama 13 yaşın altındaki (veya ilgili ülkede geçerli dijital rıza yaşının altındaki) çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplanmaz.
+        </p>
+
+        <h2>8. Politika Değişiklikleri ve Destek</h2>
+        <p>
+          Bu Gizlilik Politikası zaman zaman güncellenebilir. Güncel sürüm her zaman bu sayfada ve uygulama içindeki Gizlilik Politikası ekranında "Son güncelleme" tarihi yenilenerek yayımlanır. Gizlilikle ilgili soru ve talepleriniz için uygulamanın Google Play mağaza sayfasındaki geliştirici iletişim kanalını kullanabilirsiniz.
+        </p>
+      </div>
+
+      <div id="lang-en" class="lang-panel hidden" lang="en">
+        <span class="badge">Habit Tracker · Privacy Policy</span>
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          Last updated: <strong>December 17, 2026</strong>
+        </p>
+
+        <p>
+          This Privacy Policy explains how <strong>Alışkanlık Takibi (Habit Tracker)</strong> handles, stores, and protects your information when you use our Android application.
+        </p>
+
+        <h2>1. Locally Stored Data</h2>
+        <p>
+          Habit Tracker works <strong>offline by default</strong>. You can use the app without creating an account or signing in. When used locally, the following data is stored solely on your device:
+        </p>
+        <ul>
+          <li>Habit names, colors, icons, schedules, archived status, and reminder times/sounds,</li>
+          <li>Daily completion logs (check-ins), streak records, trophies, and streak rescue token balance,</li>
+          <li>App preferences such as theme mode, first day of week, evening streak alert settings, onboarding completion status, and daily ad frequency counters.</li>
+        </ul>
+        <p>
+          If Android Auto Backup is enabled on your device, Android may back up local app data to your Google backup account according to your device settings.
+        </p>
+
+        <h2>2. Optional Google Sign-In and Cloud Synchronization</h2>
+        <p>
+          You may optionally sign in with Google during onboarding or in Settings to enable backup and multi-device synchronization. When you sign in:
+        </p>
+        <ul>
+          <li>Authentication is handled via Google authentication services. We receive your account identifier, display name, and email address strictly for authentication and account display.</li>
+          <li>Your habits, completion logs, trophy/token state, and app preferences are synced to Google cloud storage in a private space dedicated solely to your account.</li>
+          <li>Access controls restrict read and write access exclusively to your authenticated account.</li>
+          <li>Signing out stops cloud synchronization while keeping your local data intact on your device.</li>
+        </ul>
+
+        <h2>3. Advertising (Google AdMob)</h2>
+        <p>
+          To keep the app free, we display limited <strong>Google AdMob</strong> advertisements (app open ads and interstitial ads in the streak rescue mini-game flow, subject to daily caps).
+        </p>
+        <p>
+          Google AdMob and its advertising partners may collect and process device identifiers (such as Android Advertising ID), IP address, approximate location, device diagnostics, and ad interaction events for ad delivery, frequency capping, fraud prevention, and measurement. Please review <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google's Advertising Policies</a>. You can manage or limit ad personalization in your Android device settings under <em>Settings → Google → Ads</em>.
+        </p>
+
+        <h2>4. Notifications and Local Alarms</h2>
+        <p>
+          Habit reminders and evening streak alerts are scheduled locally on your device using device notification and scheduled alarm permissions. No external push notification server is used for reminders.
+        </p>
+
+        <h2>5. Data Sharing</h2>
+        <p>
+          We do not sell or rent your personal data. Data is only processed by the third-party service providers described above (Google cloud services and Google AdMob) as necessary to provide cloud sync and advertising functionality.
+        </p>
+
+        <h2>6. Data Retention and Deletion</h2>
+        <ul>
+          <li><strong>Local data:</strong> You can delete your local data at any time by deleting habits in the app, clearing the app's storage in Android settings, or uninstalling the app.</li>
+          <li><strong>Cloud data:</strong> If you signed in with Google and wish to delete your cloud-synced data and authentication record, you may submit a deletion request through the developer support channel listed on the app's Google Play store page. Verified requests are processed within a reasonable timeframe (up to 30 days).</li>
+        </ul>
+
+        <h2>7. Children's Privacy</h2>
+        <p>
+          The app is not directed to children under the age of 13 (or the minimum age required by applicable law in your jurisdiction). We do not knowingly collect personal information from children.
+        </p>
+
+        <h2>8. Changes and Support</h2>
+        <p>
+          We may update this Privacy Policy from time to time. Any changes will be posted on this page and reflected in the app with an updated "Last updated" date. For privacy questions or requests, please reach out via the developer contact channel listed on the app's Google Play store page.
+        </p>
+      </div>
+
+      <footer class="footer">
+        <span>Alışkanlık Takibi · Habit Tracker</span>
+        <a href="./terms-of-service.html">Kullanım Koşulları / Terms of Service</a>
+      </footer>
+    </article>
+  </main>
+
+  <noscript>
+    <style>.lang-panel.hidden { display: block !important; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }</style>
+  </noscript>
+  <script>
+    function setLang(lang) {
+      var normalized = lang === 'en' ? 'en' : 'tr';
+      document.getElementById('lang-tr').classList.toggle('hidden', normalized !== 'tr');
+      document.getElementById('lang-en').classList.toggle('hidden', normalized !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', normalized === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+      document.documentElement.lang = normalized;
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var requested = params.get('lang') || (window.location.hash === '#en' ? 'en' : '');
+      if (requested === 'en' || requested === 'tr') {
+        setLang(requested);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('tr')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>

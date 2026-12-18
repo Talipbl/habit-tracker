@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="108" height="108" rx="24" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#28D9A7" />
+      <stop offset="52%" stop-color="#12B886" />
+      <stop offset="100%" stop-color="#098763" />
+    </linearGradient>
+    <linearGradient id="leftLeaf" x1="34.2" y1="39.2" x2="51.8" y2="56.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#30D9A7" />
+      <stop offset="100%" stop-color="#12B886" />
+    </linearGradient>
+    <linearGradient id="rightLeaf" x1="70.2" y1="35.6" x2="52.2" y2="53.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19C491" />
+      <stop offset="100%" stop-color="#0A8562" />
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="60" y1="59" x2="76" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF8F5E" />
+      <stop offset="100%" stop-color="#FF5E62" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bgGrad)" />
+    <path d="M0,0 L68,0 C60,26 36,48 0,56 Z" fill="#A7F7DC" fill-opacity="0.24" />
+    <path d="M108,46 C86,58 68,80 54,108 L108,108 Z" fill="#065C43" fill-opacity="0.26" />
+
+    <path d="M41,30 L63,30 C70.18,30 76,35.82 76,43 L76,65 C76,72.18 70.18,78 63,78 L41,78 C33.82,78 28,72.18 28,65 L28,43 C28,35.82 33.82,30 41,30 Z" fill="#043D2C" fill-opacity="0.18" />
+    <path d="M41,28 L63,28 C70.18,28 76,33.82 76,41 L76,63 C76,70.18 70.18,76 63,76 L41,76 C33.82,76 28,70.18 28,63 L28,41 C28,33.82 33.82,28 41,28 Z" fill="#FFFFFF" />
+    <path d="M28,58 C39,52.5 59,54.5 76,60.5 L76,63 C76,70.18 70.18,76 63,76 L41,76 C33.82,76 28,70.18 28,63 Z" fill="#ECFAF4" />
+
+    <path d="M50.3,51.5 L53.7,51.5 L53.7,67.5 C53.7,68.4 52.9,69.2 52.0,69.2 C51.1,69.2 50.3,68.4 50.3,67.5 Z" fill="#0B8F6A" />
+    <path d="M51.8,56.5 C41.2,56.5 34.2,48.8 34.2,39.2 C44.6,39.2 51.8,45.8 51.8,56.5 Z" fill="url(#leftLeaf)" />
+    <path d="M38.6,43.5 C43.0,46.2 47.2,50.2 50.4,54.8" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M52.2,53.8 C52.2,42.5 60.0,35.2 70.2,35.6 C70.2,46.0 62.8,53.8 52.2,53.8 Z" fill="url(#rightLeaf)" />
+    <path d="M65.6,39.8 C61.0,42.8 56.5,47.2 53.5,52.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M43.5,32.5 L44.4,35.0 L46.9,35.9 L44.4,36.8 L43.5,39.3 L42.6,36.8 L40.1,35.9 L42.6,35.0 Z" fill="#FFB74D" />
+
+    <circle cx="68" cy="68.5" r="11.3" fill="#7A1F1F" fill-opacity="0.22" />
+    <circle cx="68" cy="67" r="11.5" fill="#FFFFFF" />
+    <circle cx="68" cy="67" r="9.5" fill="url(#badgeGrad)" />
+    <path d="M63.8,67.3 L66.8,70.3 L72.8,64.1" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

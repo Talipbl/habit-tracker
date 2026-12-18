@@ -1,0 +1,8 @@
+---
+description: specs/done/ is immutable
+globs: specs/done/**
+alwaysApply: false
+---
+Files under specs/done/ are shipped specs and are immutable. Do not edit, rename, or delete
+them. If a shipped behavior must change, open a new spec in specs/active/ that references the
+shipped one (Supersedes).

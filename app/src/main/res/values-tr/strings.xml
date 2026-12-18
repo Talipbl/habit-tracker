@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alışkanlık Takibi</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Bugün</string>
+    <string name="nav_habits">Alışkanlıklar</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Today -->
+    <string name="today_title">Bugün</string>
+    <string name="today_empty_title">Henüz alışkanlık yok</string>
+    <string name="today_empty_body">İlk alışkanlığını ekleyerek başla.</string>
+    <string name="today_none_scheduled">Bugün için planlanmış alışkanlık yok.</string>
+    <string name="today_completed_section">Tamamlananlar</string>
+    <string name="today_pending_section">Bekleyenler</string>
+    <string name="today_progress_title">Bugünkü ilerleme</string>
+    <string name="today_progress_count">%1$d / %2$d tamamlandı</string>
+    <string name="today_progress_all_done">Harika, bugünü tamamladın!</string>
+    <string name="today_progress_keep_going">Devam et, alışkanlıklarını işaretle.</string>
+    <string name="add_habit">Alışkanlık ekle</string>
+    <string name="mark_complete">Tamamla</string>
+    <string name="mark_incomplete">Geri al</string>
+
+    <!-- Habits list -->
+    <string name="habits_title">Alışkanlıklar</string>
+    <string name="habits_active">Aktif</string>
+    <string name="habits_archived">Arşiv</string>
+    <string name="habits_tab_active_count">Aktif (%1$d)</string>
+    <string name="habits_tab_archived_count">Arşiv (%1$d)</string>
+    <string name="habits_empty">Alışkanlık listesi boş.</string>
+    <string name="habits_empty_archived">Arşivlenmiş alışkanlık yok.</string>
+    <string name="archive">Arşivle</string>
+    <string name="unarchive">Arşivden çıkar</string>
+    <string name="delete">Sil</string>
+    <string name="edit">Düzenle</string>
+    <string name="delete_habit_title">Alışkanlığı sil?</string>
+    <string name="delete_habit_body">Bu işlem geri alınamaz. Tüm kayıtlar silinir.</string>
+    <string name="confirm">Onayla</string>
+    <string name="cancel">İptal</string>
+    <string name="snackbar_habit_saved">Alışkanlık kaydedildi</string>
+    <string name="snackbar_habit_archived">Alışkanlık arşivlendi</string>
+    <string name="snackbar_habit_unarchived">Alışkanlık arşivden çıkarıldı</string>
+    <string name="snackbar_habit_deleted">Alışkanlık silindi</string>
+
+    <!-- Edit / Create -->
+    <string name="create_habit_title">Yeni alışkanlık</string>
+    <string name="edit_habit_title">Alışkanlığı düzenle</string>
+    <string name="edit_section_basics">Temel</string>
+    <string name="edit_reminder_time_value">Saat: %1$s</string>
+    <string name="habit_name">İsim</string>
+    <string name="habit_name_required">İsim gerekli</string>
+    <string name="habit_color">Renk</string>
+    <string name="habit_icon">İkon</string>
+    <string name="frequency">Sıklık</string>
+    <string name="frequency_daily">Her gün</string>
+    <string name="frequency_custom">Seçili günler</string>
+    <string name="reminder">Hatırlatıcı</string>
+    <string name="reminder_enabled">Hatırlatıcı açık</string>
+    <string name="reminder_time">Saat</string>
+    <string name="reminder_sound">Bildirim sesi</string>
+    <string name="reminder_sound_default">Varsayılan</string>
+    <string name="save">Kaydet</string>
+    <string name="weekday_mon">Pzt</string>
+    <string name="weekday_tue">Sal</string>
+    <string name="weekday_wed">Çar</string>
+    <string name="weekday_thu">Per</string>
+    <string name="weekday_fri">Cum</string>
+    <string name="weekday_sat">Cmt</string>
+    <string name="weekday_sun">Paz</string>
+    <string name="select_at_least_one_day">En az bir gün seç</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Detay</string>
+    <string name="detail_section_stats">İstatistikler</string>
+    <string name="detail_reminder_at">Hatırlatıcı: %1$s</string>
+    <string name="detail_reminder_off">Hatırlatıcı kapalı</string>
+    <string name="current_streak">Mevcut seri</string>
+    <string name="longest_streak">En uzun seri</string>
+    <string name="rate_7_days">Son 7 gün</string>
+    <string name="rate_30_days">Son 30 gün</string>
+    <string name="calendar_title">Takvim</string>
+    <string name="completion_rate">%1$d%%</string>
+    <string name="previous_month">Önceki ay</string>
+    <string name="next_month">Sonraki ay</string>
+    <string name="detail_streak_empty">Henüz seri yok. Bugün tamamlayarak başla.</string>
+    <string name="detail_calendar_empty">Bu ayda tamamlanmış gün yok.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_section_account">Hesap</string>
+    <string name="settings_section_appearance">Görünüm</string>
+    <string name="settings_section_notifications">Bildirimler</string>
+    <string name="settings_section_support">Destek</string>
+    <string name="settings_sign_in_google">Google ile giriş</string>
+    <string name="settings_sign_in_body">İsteğe bağlı yedekleme ve cihazlar arası senkron</string>
+    <string name="settings_add_google_account">Cihazda Google hesabı yok. Hesap ekleme ekranı açıldı; ekledikten sonra tekrar giriş yap.</string>
+    <string name="settings_sign_out">Çıkış yap</string>
+    <string name="settings_signed_in_as">Giriş yapıldı: %1$s</string>
+    <string name="settings_sync_idle">Senkron bekliyor</string>
+    <string name="settings_sync_syncing">Senkronize ediliyor…</string>
+    <string name="settings_sync_success">Senkron tamam</string>
+    <string name="settings_sync_error">Senkron hatası: %1$s</string>
+    <!-- default_web_client_id: provided at build time by google-services plugin from local google-services.json (gitignored). -->
+    <string name="settings_theme_subtitle">Uygulama renk teması</string>
+    <string name="language_title">Dil</string>
+    <string name="settings_language_subtitle">Uygulama dili</string>
+    <string name="language_system">Sistem</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_english">English</string>
+    <string name="language_switch_tr">TR</string>
+    <string name="language_switch_en">EN</string>
+    <string name="language_switch_tr_cd">Türkçeye geç</string>
+    <string name="language_switch_en_cd">İngilizceye geç</string>
+    <string name="settings_first_day_subtitle">Takvim ve haftalık görünüm</string>
+    <string name="settings_open_system_notifications">Sistem bildirim ayarları</string>
+    <string name="settings_open_system_notifications_body">Uygulama bildirimlerini Android ayarlarından yönet</string>
+    <string name="settings_exact_alarm_title">Tam saatli alarm</string>
+    <string name="settings_pick_time_subtitle">Dokunarak saat seç</string>
+    <string name="settings_version">Sürüm</string>
+    <string name="settings_section_legal">Yasal</string>
+    <string name="settings_privacy_title">Gizlilik Politikası</string>
+    <string name="settings_privacy_policy_body">Veri saklama, bulut senkron ve reklam bilgileri</string>
+    <string name="settings_terms_title">Kullanım Koşulları</string>
+    <string name="settings_terms_body">Uygulama kullanım şartları ve sorumluluklar</string>
+
+    <!-- Legal -->
+    <string name="legal_privacy_title">Gizlilik Politikası</string>
+    <string name="legal_terms_title">Kullanım Koşulları</string>
+    <string name="legal_last_updated">Son güncelleme: %1$s</string>
+    <string name="legal_last_updated_date">17 Aralık 2026</string>
+    <string name="legal_open_in_browser">Tarayıcıda aç</string>
+    <string name="legal_open_public_page">Genel web sayfasını aç</string>
+    <string name="legal_no_browser_app">Web tarayıcısı bulunamadı</string>
+    <string name="legal_onboarding_prefix">Devam ederek yasal belgeleri inceleyebilirsin:</string>
+    <string name="legal_privacy_intro">Alışkanlık Takibi varsayılan olarak çevrimdışı çalışır. Bu politika, uygulama içinde verilerinin nasıl saklandığını, isteğe bağlı bulut senkronizasyonunu ve reklam servislerini açıklar.</string>
+    <string name="legal_privacy_s1_title">1. Cihazda Yerel Olarak Saklanan Veriler</string>
+    <string name="legal_privacy_s1_body">Hesap açmadan uygulamayı kullanabilirsin. Alışkanlık adları, renk ve ikonlar, planlı günler, hatırlatıcı ayarları, günlük tamamlama geçmişi, seri/kupa/jeton durumları ve tema gibi tercihlerin yalnızca cihazında yerel olarak saklanır. Android cihazında otomatik yedekleme açıksa sistem kendi yedekleme mekanizmasını kullanabilir.</string>
+    <string name="legal_privacy_s2_title">2. İsteğe Bağlı Google Girişi ve Bulut Senkronizasyonu</string>
+    <string name="legal_privacy_s2_body">Ayarlar veya ilk kurulumdan Google ile giriş yaparsan temel hesap bilgilerin (hesap kimliğin, adın ve e-posta adresin) yalnızca oturum açma ve hesap görünümü için kullanılır. Alışkanlıkların, tamamlama kayıtların, kupa/jeton durumun ve tercihlerin Google bulut altyapısında yalnızca sana özel kullanıcı alanında saklanır. Çıkış yaptığında bulut senkronu durur, cihazdaki yerel verilerin korunur.</string>
+    <string name="legal_privacy_s3_title">3. Reklamlar (Google AdMob)</string>
+    <string name="legal_privacy_s3_body">Uygulamanın ücretsiz sunulabilmesi için günlük sınırlı Google AdMob uygulama açılış ve seri kurtarma geçiş reklamları gösterilebilir. Google AdMob; reklam sunumu, sıklık kontrolü ve ölçümleme için reklam kimliği (Advertising ID), IP adresi, cihaz bilgileri ve reklam etkileşimlerini Google Gizlilik Politikası kapsamında işleyebilir. Reklam kişiselleştirmesini Android Ayarlar → Google → Reklamlar menüsünden yönetebilirsin.</string>
+    <string name="legal_privacy_s4_title">4. Bildirimler ve Yerel Alarmlar</string>
+    <string name="legal_privacy_s4_body">Alışkanlık hatırlatıcıları ve akşam seri uyarıları yalnızca cihaz içinde yerel bildirim ve zamanlı alarm izinleriyle planlanır. Harici bir anlık bildirim sunucusu kullanılmaz.</string>
+    <string name="legal_privacy_s5_title">5. Veri Paylaşımı, Silme ve Çocukların Gizliliği</string>
+    <string name="legal_privacy_s5_body">Kişisel verilerin satılmaz veya kiralanmaz. Yerel verilerini uygulama içinden veya uygulamayı kaldırarak istediğin zaman silebilirsin. Bulut verilerinin silinmesi ve gizlilik taleplerin için uygulamanın Google Play mağaza sayfasındaki geliştirici iletişim kanalını kullanabilirsin. Uygulama 13 yaş altı çocuklara yönelik değildir.</string>
+
+    <string name="legal_terms_intro">Alışkanlık Takibi uygulamasını indirerek veya kullanarak aşağıdaki Kullanım Koşullarını kabul etmiş sayılırsın.</string>
+    <string name="legal_terms_s1_title">1. Hizmetin Kapsamı</string>
+    <string name="legal_terms_s1_body">Alışkanlık Takibi; alışkanlık oluşturma, günlük check-in, seri ve istatistik takibi, yerel hatırlatıcılar, seri kurtarma mini oyunları/jetonları ve isteğe bağlı bulut yedekleme sunan kişisel üretkenlik uygulamasıdır.</string>
+    <string name="legal_terms_s2_title">2. Hesap ve Veri Sorumluluğu</string>
+    <string name="legal_terms_s2_body">Uygulamayı üyeliksiz kullanabilirsin. Google ile giriş yaptığında hesap güvenliğinden sen sorumlusun. Sadece yerel kullanım durumunda cihaz sıfırlama veya uygulama kaldırma kaynaklı veri kayıplarından geliştirici sorumlu değildir.</string>
+    <string name="legal_terms_s3_title">3. Uygulama İçi Jetonlar ve Kupalar</string>
+    <string name="legal_terms_s3_body">Kazanılan kupalar ve seri kurtarma jetonları yalnızca oyunlaştırma amaçlı sanal öğelerdir; parasal değeri yoktur, nakde çevrilemez veya başka kullanıcılara devredilemez.</string>
+    <string name="legal_terms_s4_title">4. Kabul Edilebilir Kullanım ve Üçüncü Taraf Servisler</string>
+    <string name="legal_terms_s4_body">Uygulamayı yalnızca yasal ve kişisel amaçlarla kullanmayı, bulut veya reklam altyapısını kötüye kullanmamayı kabul edersin. İsteğe bağlı bulut senkronu Google bulut hizmetleri, reklamlar ise Google AdMob üzerinden çalışır ve Google koşullarına tabidir.</string>
+    <string name="legal_terms_s5_title">5. Garanti Reddi ve Sorumluluk Sınırı</string>
+    <string name="legal_terms_s5_body">Uygulama olduğu gibi sunulur. Hatırlatıcıların zamanında ulaşması Android izinlerine ve pil optimizasyonuna bağlıdır. Uygulama tıbbi, psikolojik veya profesyonel sağlık tavsiyesi niteliği taşımaz.</string>
+    <string name="legal_terms_s6_title">6. Değişiklikler ve Destek</string>
+    <string name="legal_terms_s6_body">Koşullar ve özellikler zaman zaman güncellenebilir. Güncel metin her zaman genel web sayfasında ve uygulama içinde yayımlanır. Soruların için uygulamanın Google Play mağaza sayfasındaki geliştirici iletişim kanalını kullanabilirsin.</string>
+    <string name="theme_title">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="first_day_of_week">Haftanın ilk günü</string>
+    <string name="first_day_monday">Pazartesi</string>
+    <string name="first_day_sunday">Pazar</string>
+    <string name="notifications_title">Bildirim izni</string>
+    <string name="notifications_permission_needed">Hatırlatıcılar için bildirim izni gerekli.</string>
+    <string name="notifications_permission_granted">Bildirim izni verildi.</string>
+    <string name="request_permission">İzin ver</string>
+    <string name="streak_evening_title">Gün sonu seri uyarısı</string>
+    <string name="streak_evening_body">Serisi olan ve bugün henüz tamamlanmayan alışkanlıklar için akşam hatırlatması.</string>
+    <string name="streak_evening_enabled">Akşam uyarısını aç</string>
+    <string name="streak_evening_time_label">Saat: %1$s</string>
+    <string name="streak_evening_save_time">Saati kaydet</string>
+    <string name="streak_evening_channel_name">Seri uyarıları</string>
+    <string name="streak_evening_channel_desc">Gün sonunda seri kaybetme hatırlatmaları</string>
+    <string name="streak_evening_notification_title">Serin risk altında</string>
+    <string name="streak_evening_notification_body">Bugün tamamla: %1$s</string>
+    <string name="streak_evening_notification_more"> ve %1$d tane daha</string>
+    <string name="exact_alarm_needed">Tam saatli hatırlatıcı için alarm izni gerekli. İzin yoksa bildirim gecikebilir veya atlanabilir.</string>
+    <string name="exact_alarm_granted">Tam saatli alarm izni verildi.</string>
+    <string name="request_exact_alarm">Alarm iznini aç</string>
+    <string name="about_body">Veriler varsayılan olarak bu cihazda saklanır. Google ile giriş yaparsan buluta yedeklenir ve senkronlanır.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Alışkanlık hatırlatıcıları</string>
+    <string name="notification_channel_desc">Planladığın saatlerde hatırlatmalar</string>
+    <string name="reminder_notification_title">Alışkanlık zamanı</string>
+    <string name="reminder_notification_body">%1$s — bugün için hazır mısın?</string>
+
+    <!-- Trophies -->
+    <string name="achievements_title">Başarılar</string>
+    <string name="achievements_open">Başarılar</string>
+    <string name="achievements_global">Genel kupalar</string>
+    <string name="trophy_celebration_eyebrow">Kupa kazandın!</string>
+    <string name="trophy_celebration_dismiss">Devam etmek için dokun</string>
+    <string name="trophy_celebration_continue">Harika!</string>
+    <string name="trophy_replay_hint">Kutlamayı izle</string>
+    <string name="achievements_progress_label">İlerleme</string>
+    <string name="achievements_progress_value">%1$d / %2$d</string>
+    <string name="tokens_label">Jeton</string>
+    <string name="trophy_first_check_in">İlk adım</string>
+    <string name="trophy_first_check_in_locked">İlk tamamlamanı işaretle</string>
+    <string name="trophy_first_check_in_unlocked">İlk tamamlaman kaydedildi</string>
+    <string name="trophy_five_habits">Koleksiyon</string>
+    <string name="trophy_five_habits_locked">5 alışkanlık oluştur</string>
+    <string name="trophy_five_habits_unlocked">5 alışkanlık oluşturdun</string>
+    <string name="trophy_ten_habits">Koleksiyon+</string>
+    <string name="trophy_ten_habits_locked">10 alışkanlık oluştur</string>
+    <string name="trophy_ten_habits_unlocked">10 alışkanlık oluşturdun</string>
+    <string name="trophy_perfect_day">Mükemmel gün</string>
+    <string name="trophy_perfect_day_locked">Planlı tüm alışkanlıkları bir günde tamamla</string>
+    <string name="trophy_perfect_day_unlocked">Planlı bir günün tamamını bitirdin</string>
+    <string name="trophy_double_perfect">Çift mükemmel</string>
+    <string name="trophy_double_perfect_locked">İki ayrı günde mükemmel gün yap</string>
+    <string name="trophy_double_perfect_unlocked">İki mükemmel gün tamamladın</string>
+    <string name="trophy_three_in_one_day">Erken kuş</string>
+    <string name="trophy_three_in_one_day_locked">Aynı günde 3 alışkanlık tamamla</string>
+    <string name="trophy_three_in_one_day_unlocked">Aynı günde 3 alışkanlık bitirdin</string>
+    <string name="trophy_active_days_7">İstikrar (7)</string>
+    <string name="trophy_active_days_7_locked">7 farklı günde check-in yap</string>
+    <string name="trophy_active_days_7_unlocked">7 farklı günde check-in yaptın</string>
+    <string name="trophy_active_days_30">İstikrar (30)</string>
+    <string name="trophy_active_days_30_locked">30 farklı günde check-in yap</string>
+    <string name="trophy_active_days_30_unlocked">30 farklı günde check-in yaptın</string>
+    <string name="trophy_weekly_champion">Haftalık şampiyon</string>
+    <string name="trophy_weekly_champion_locked">7 gün üst üste en az bir tamamlama yap</string>
+    <string name="trophy_weekly_champion_unlocked">7 gün üst üste aktif kaldın</string>
+    <string name="trophy_unlocked">Açıldı</string>
+    <string name="trophy_locked">Kilitli</string>
+    <string name="streak_goals_title">Seri hedefleri</string>
+    <string name="streak_goal_all_done">Tüm seri hedefleri açıldı</string>
+    <string name="streak_goal_locked">%1$d günlük seriye ulaş</string>
+    <string name="snackbar_trophy_first_check_in">İlk adım kupası açıldı</string>
+    <string name="snackbar_trophy_five_habits">5 alışkanlık kupası açıldı</string>
+    <string name="snackbar_trophy_ten_habits">10 alışkanlık kupası açıldı</string>
+    <string name="snackbar_trophy_perfect_day">Mükemmel gün kupası açıldı</string>
+    <string name="snackbar_trophy_double_perfect">Çift mükemmel kupası açıldı</string>
+    <string name="snackbar_trophy_three_in_one_day">Erken kuş kupası açıldı</string>
+    <string name="snackbar_trophy_active_days_7">7 günlük istikrar kupası açıldı</string>
+    <string name="snackbar_trophy_active_days_30">30 günlük istikrar kupası açıldı</string>
+    <string name="snackbar_trophy_weekly_champion">Haftalık şampiyon kupası açıldı</string>
+    <string name="tokens_balance">Jeton: %1$d</string>
+    <string name="rescue_title">Seriyi kurtar</string>
+    <string name="rescue_gap_body">%1$d planlı günü kaçırdın. Oyunu kazanarak veya jeton harcayarak seriyi toparlayabilirsin.</string>
+    <string name="rescue_tokens_balance">Jeton bakiyen: %1$d</string>
+    <string name="rescue_play_games">%1$d mini oyun oyna</string>
+    <string name="rescue_spend_tokens">%1$d jeton harca</string>
+    <string name="rescue_tokens_insufficient">Yeterli jeton yok</string>
+    <string name="rescue_game_progress">Oyun %1$d / %2$d</string>
+    <string name="rescue_game_failed">Oyun başarısız. Oturum sıfırlandı.</string>
+    <string name="rescue_success">Seri kurtarıldı</string>
+    <string name="rescue_unavailable">Kurtarma şu an mümkün değil</string>
+    <string name="rescue_tier_easy">Seviye: Kolay</string>
+    <string name="rescue_tier_medium">Seviye: Orta</string>
+    <string name="rescue_tier_hard">Seviye: Zor</string>
+    <string name="rescue_game_rhythm">Ritim — sırayı tekrarla</string>
+    <string name="rescue_game_memory">Hafıza — yanan hücreleri tekrarla</string>
+    <string name="rescue_game_swipe">Kaydır — yönleri tekrarla</string>
+    <string name="rescue_game_repeat">Şimdi tekrarla</string>
+    <string name="rescue_game_swipe_now">Şimdi kaydır</string>
+    <string name="rescue_game_swipe_progress">%1$d / %2$d</string>
+    <string name="rescue_swipe_up">Yukarı</string>
+    <string name="rescue_swipe_down">Aşağı</string>
+    <string name="rescue_swipe_left">Sola</string>
+    <string name="rescue_swipe_right">Sağa</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_page1_title">Her gününü kolayca takip et</string>
+    <string name="onboarding_page1_body">Alışkanlıklarını işaretle, bugünkü ilerlemeni tek bakışta gör ve küçük adımlarla büyümeye devam et.</string>
+    <string name="onboarding_page2_title">Serini koru, ritmini yakala</string>
+    <string name="onboarding_page2_body">Hatırlatıcılar ve akşam uyarısı sayesinde serini kaybetmeden istikrarlı kal.</string>
+    <string name="onboarding_page3_title">İstersen buluta yedekle</string>
+    <string name="onboarding_page3_body">Google ile giriş yaparak cihazlar arası senkron açabilir veya üyeliksiz hemen başlayabilirsin.</string>
+    <string name="onboarding_skip">Atla</string>
+    <string name="onboarding_prev">Geri</string>
+    <string name="onboarding_next">İleri</string>
+    <string name="onboarding_continue_without_account">Üyeliksiz devam et</string>
+    <string name="onboarding_sign_in_google">Google ile giriş</string>
+
+    <!-- Common -->
+    <string name="back">Geri</string>
+    <string name="close">Kapat</string>
+    <string name="error_generic">Bir şeyler ters gitti</string>
+</resources>

@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alışkanlık Takibi — Habit Tracker for Android</title>
+  <meta name="description" content="Alışkanlık Takibi (Habit Tracker): Çevrimdışı öncelikli Android alışkanlık takip uygulaması. Günlük check-in, seri takibi, yerel hatırlatıcılar ve isteğe bağlı Google bulut senkronizasyonu." />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <style>
+    :root {
+      --bg: #f3f7f5;
+      --surface: #ffffff;
+      --surface-alt: #eaf3ee;
+      --text: #1a1f1c;
+      --muted: #5a6961;
+      --primary: #12b886;
+      --primary-deep: #0b8f6a;
+      --primary-soft: #d3f9e8;
+      --border: #d5e0da;
+      --shadow: 0 10px 30px rgba(15, 20, 18, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1412;
+        --surface: #1a211e;
+        --surface-alt: #212b26;
+        --text: #e2e8e4;
+        --muted: #9aaba2;
+        --primary: #5ee0a8;
+        --primary-deep: #38c98e;
+        --primary-soft: #17362b;
+        --border: #2c3832;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--primary-deep); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(18, 184, 134, 0.25);
+    }
+    .header-right {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.92rem;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .nav-links a:hover {
+      color: var(--primary-deep);
+      text-decoration: underline;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 680px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 26px 22px;
+        gap: 18px;
+      }
+    }
+    .hero-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      box-shadow: 0 12px 26px rgba(18, 184, 134, 0.28);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary-deep);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      line-height: 1.22;
+    }
+    .hero-lead {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 1.04rem;
+      max-width: 62ch;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: transparent;
+    }
+    .btn-primary:hover { background: var(--primary-deep); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+    }
+    .btn-secondary:hover { border-color: var(--primary); color: var(--primary-deep); }
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+    .section h2 {
+      margin: 0 0 6px;
+      font-size: 1.32rem;
+      color: var(--text);
+    }
+    .section-subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .feature-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .feature-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+      color: var(--primary-deep);
+    }
+    .feature-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .data-list {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .data-list li { margin-bottom: 8px; }
+    .data-list strong { color: var(--text); }
+    .legal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+    .link-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      background: var(--surface-alt);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .link-card:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+    .link-card h3 {
+      margin: 0 0 4px;
+      font-size: 1.04rem;
+      color: var(--primary-deep);
+    }
+    .link-card p {
+      margin: 0;
+      font-size: 0.91rem;
+      color: var(--muted);
+    }
+    .lang-panel.hidden { display: none; }
+    .footer {
+      margin-top: 24px;
+      padding: 16px 4px 0;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .footer a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <a class="brand" href="./index.html">
+        <img src="./icon.svg" alt="Alışkanlık Takibi" />
+        <span>Alışkanlık Takibi</span>
+      </a>
+      <div class="header-right">
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./privacy-policy.html">Gizlilik Politikası / Privacy</a>
+          <a href="./terms-of-service.html">Kullanım Koşulları / Terms</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+          <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="lang-tr" class="lang-panel" lang="tr">
+        <section class="hero">
+          <img class="hero-icon" src="./icon.svg" alt="Alışkanlık Takibi uygulama ikonu" />
+          <div>
+            <span class="badge">Android 8.0+ · Çevrimdışı Öncelikli · Ücretsiz</span>
+            <h1>Alışkanlık Takibi</h1>
+            <p class="hero-lead">
+              Günlük rutinlerini tek dokunuşla takip et, serilerini koru ve kalıcı alışkanlıklar oluştur. Verilerin varsayılan olarak cihazında kalır; istersen Google hesabınla buluta yedekleyebilirsin.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#ozellikler-tr">Özellikleri İncele</a>
+              <a class="btn btn-secondary" href="./privacy-policy.html">Gizlilik Politikası</a>
+              <a class="btn btn-secondary" href="./terms-of-service.html">Kullanım Koşulları</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="ozellikler-tr" class="section">
+          <h2>Öne Çıkan Özellikler</h2>
+          <p class="section-subtitle">Günlük istikrarı destekleyen sade, hızlı ve odaklanmış araçlar.</p>
+          <div class="features-grid">
+            <article class="feature-card">
+              <h3>Günlük Check-in &amp; İlerleme</h3>
+              <p>Her gün veya seçtiğin haftalık günler için alışkanlık oluştur; özel renk ve ikonlarla bugünkü ilerlemeni tek bakışta gör.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Seriler ve Takvim İstatistikleri</h3>
+              <p>Mevcut ve en uzun serini, aylık tamamlama takvimini ve son 7 / 30 günlük tamamlanma oranlarını takip et.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Yerel Hatırlatıcılar &amp; Akşam Uyarısı</h3>
+              <p>Her alışkanlık için ayrı bildirim saati/sesi ve serin risk altındayken gün sonu hatırlatma uyarısı planla.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Kupalar &amp; Seri Kurtarma</h3>
+              <p>Kilometre taşlarıyla kupalar ve jetonlar kazan; kaçırdığın günlerde mini oyunlarla veya jeton harcayarak serini kurtar.</p>
+            </article>
+            <article class="feature-card">
+              <h3>İsteğe Bağlı Google Bulut Senkronu</h3>
+              <p>Üyeliksiz hemen başla. Dilersen Google ile giriş yaparak alışkanlıklarını ve tercihlerini cihazlar arasında senkronla.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Açık / Koyu Tema &amp; Esneklik</h3>
+              <p>Sistem, açık veya koyu tema seçenekleri, haftanın ilk günü ayarı ve alışkanlık arşivleme desteğiyle kişiselleştir.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Gizlilik ve Google Hesabı Kullanımı</h2>
+          <p class="section-subtitle">Verilerinin kontrolü sende — şeffaf veri kullanımı.</p>
+          <ul class="data-list">
+            <li><strong>Hesap zorunlu değildir:</strong> Uygulama varsayılan olarak cihazında yerel çalışır.</li>
+            <li><strong>İsteğe bağlı Google ile giriş:</strong> Sadece sen seçtiğinde Google hesabınla oturum açılır; temel hesap bilgilerin (hesap kimliğin, görünen adın ve e-posta adresin) yalnızca kimlik doğrulama için kullanılır.</li>
+            <li><strong>Özel bulut alanı:</strong> Bulut senkronizasyonu açıkken alışkanlıkların, tamamlama kayıtların, kupa/jeton durumun ve tercihlerin Google bulut altyapısında yalnızca senin hesabına özel alanda saklanır.</li>
+            <li><strong>Veri kontrolü:</strong> Çıkış yaptığında yerel verilerin cihazında korunur. Hesap ve bulut verisi silme taleplerini uygulamanın mağaza sayfasındaki destek kanalı üzerinden iletebilirsin.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Yasal Belgeler</h2>
+          <p class="section-subtitle">Uygulamanın gizlilik ve kullanım şartlarına aşağıdan ulaşabilirsin.</p>
+          <div class="legal-grid">
+            <a class="link-card" href="./privacy-policy.html">
+              <h3>Gizlilik Politikası</h3>
+              <p>Yerel depolama, isteğe bağlı Google girişi, bulut senkronizasyonu, reklamlar ve veri hakları.</p>
+            </a>
+            <a class="link-card" href="./terms-of-service.html">
+              <h3>Kullanım Koşulları</h3>
+              <p>Hizmet kapsamı, hesap sorumlulukları, uygulama içi jeton/kupalar ve yasal uyarılar.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <div id="lang-en" class="lang-panel hidden" lang="en">
+        <section class="hero">
+          <img class="hero-icon" src="./icon.svg" alt="Habit Tracker app icon" />
+          <div>
+            <span class="badge">Android 8.0+ · Offline-First · Free</span>
+            <h1>Alışkanlık Takibi (Habit Tracker)</h1>
+            <p class="hero-lead">
+              Track your daily routines with a single tap, protect your streaks, and build lasting habits. Your data stays on your device by default, with optional Google Sign-In for cloud backup and multi-device sync.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#features-en">Explore Features</a>
+              <a class="btn btn-secondary" href="./privacy-policy.html?lang=en">Privacy Policy</a>
+              <a class="btn btn-secondary" href="./terms-of-service.html?lang=en">Terms of Service</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="features-en" class="section">
+          <h2>Key Features</h2>
+          <p class="section-subtitle">Fast, focused tools designed to help you stay consistent every day.</p>
+          <div class="features-grid">
+            <article class="feature-card">
+              <h3>Daily Check-ins &amp; Progress</h3>
+              <p>Create daily or custom weekday habits with custom colors and icons, and view your daily progress at a glance.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Streaks &amp; Calendar Analytics</h3>
+              <p>Monitor your current and longest streaks, monthly completion calendar, and 7-day / 30-day completion rates.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Local Reminders &amp; Evening Alerts</h3>
+              <p>Schedule per-habit notifications with custom sounds plus an evening streak alert when active streaks are still pending.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Trophies &amp; Streak Rescue</h3>
+              <p>Unlock milestone trophies and earn tokens; rescue missed scheduled days through mini-games or by spending tokens.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Optional Google Cloud Sync</h3>
+              <p>Start immediately without an account. Optionally sign in with Google to back up and sync habits across devices.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Themes &amp; Personalization</h3>
+              <p>Choose System, Light, or Dark theme, customize your first day of the week, and archive habits cleanly.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Privacy &amp; Google Account Usage</h2>
+          <p class="section-subtitle">Transparent data handling with offline-first design.</p>
+          <ul class="data-list">
+            <li><strong>No account required:</strong> The app runs locally on your device by default.</li>
+            <li><strong>Optional Google Sign-In:</strong> Only when you choose to sign in, basic account details (your account identifier, display name, and email address) are used strictly to authenticate your session.</li>
+            <li><strong>Private cloud storage:</strong> When signed in, your habits, check-in logs, trophy/token state, and preferences are synced to a private cloud space accessible only to your account.</li>
+            <li><strong>Data control:</strong> Signing out keeps your local data on-device. You can submit account or cloud data deletion requests through the developer support channel listed on the app store page.</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2>Legal Documents</h2>
+          <p class="section-subtitle">Review our privacy practices and terms of use below.</p>
+          <div class="legal-grid">
+            <a class="link-card" href="./privacy-policy.html?lang=en">
+              <h3>Privacy Policy</h3>
+              <p>Details on local storage, optional Google Sign-In, cloud sync, ads, and data rights.</p>
+            </a>
+            <a class="link-card" href="./terms-of-service.html?lang=en">
+              <h3>Terms of Service</h3>
+              <p>Scope of service, account responsibility, in-app tokens/trophies, and legal disclaimers.</p>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Alışkanlık Takibi · Habit Tracker</span>
+      <div class="footer-links">
+        <a href="./privacy-policy.html">Gizlilik Politikası / Privacy Policy</a>
+        <a href="./terms-of-service.html">Kullanım Koşulları / Terms of Service</a>
+      </div>
+    </footer>
+  </div>
+
+  <noscript>
+    <style>.lang-panel.hidden { display: block !important; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border); }</style>
+  </noscript>
+  <script>
+    function setLang(lang) {
+      var normalized = lang === 'en' ? 'en' : 'tr';
+      document.getElementById('lang-tr').classList.toggle('hidden', normalized !== 'tr');
+      document.getElementById('lang-en').classList.toggle('hidden', normalized !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', normalized === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+      document.documentElement.lang = normalized;
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var requested = params.get('lang') || (window.location.hash === '#en' ? 'en' : '');
+      if (requested === 'en' || requested === 'tr') {
+        setLang(requested);
+      } else if (navigator.language && !navigator.language.toLowerCase().startsWith('tr')) {
+        setLang('en');
+      }
+    })();
+  </script>
+</body>
+</html>

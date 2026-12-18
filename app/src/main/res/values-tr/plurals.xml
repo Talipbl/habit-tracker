@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days_count">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="streak_goal_day">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="streak_goal_next">
+        <item quantity="one">Sıradaki hedef: %d gün</item>
+        <item quantity="other">Sıradaki hedef: %d gün</item>
+    </plurals>
+    <plurals name="rescue_cta">
+        <item quantity="one">Seriyi kurtar (%d gün)</item>
+        <item quantity="other">Seriyi kurtar (%d gün)</item>
+    </plurals>
+</resources>

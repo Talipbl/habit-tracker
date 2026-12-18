@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Habit Tracker</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Today -->
+    <string name="today_title">Today</string>
+    <string name="today_empty_title">No habits yet</string>
+    <string name="today_empty_body">Add your first habit to get started.</string>
+    <string name="today_none_scheduled">No habits scheduled for today.</string>
+    <string name="today_completed_section">Completed</string>
+    <string name="today_pending_section">Pending</string>
+    <string name="today_progress_title">Today\'s progress</string>
+    <string name="today_progress_count">%1$d / %2$d completed</string>
+    <string name="today_progress_all_done">Nice work, you finished today!</string>
+    <string name="today_progress_keep_going">Keep going and check off your habits.</string>
+    <string name="add_habit">Add habit</string>
+    <string name="mark_complete">Complete</string>
+    <string name="mark_incomplete">Undo</string>
+
+    <!-- Habits list -->
+    <string name="habits_title">Habits</string>
+    <string name="habits_active">Active</string>
+    <string name="habits_archived">Archived</string>
+    <string name="habits_tab_active_count">Active (%1$d)</string>
+    <string name="habits_tab_archived_count">Archived (%1$d)</string>
+    <string name="habits_empty">Your habit list is empty.</string>
+    <string name="habits_empty_archived">No archived habits.</string>
+    <string name="archive">Archive</string>
+    <string name="unarchive">Unarchive</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="delete_habit_title">Delete this habit?</string>
+    <string name="delete_habit_body">This cannot be undone. All logs will be deleted.</string>
+    <string name="confirm">Confirm</string>
+    <string name="cancel">Cancel</string>
+    <string name="snackbar_habit_saved">Habit saved</string>
+    <string name="snackbar_habit_archived">Habit archived</string>
+    <string name="snackbar_habit_unarchived">Habit restored from archive</string>
+    <string name="snackbar_habit_deleted">Habit deleted</string>
+
+    <!-- Edit / Create -->
+    <string name="create_habit_title">New habit</string>
+    <string name="edit_habit_title">Edit habit</string>
+    <string name="edit_section_basics">Basics</string>
+    <string name="edit_reminder_time_value">Time: %1$s</string>
+    <string name="habit_name">Name</string>
+    <string name="habit_name_required">Name is required</string>
+    <string name="habit_color">Color</string>
+    <string name="habit_icon">Icon</string>
+    <string name="frequency">Frequency</string>
+    <string name="frequency_daily">Every day</string>
+    <string name="frequency_custom">Selected days</string>
+    <string name="reminder">Reminder</string>
+    <string name="reminder_enabled">Reminder on</string>
+    <string name="reminder_time">Time</string>
+    <string name="reminder_sound">Notification sound</string>
+    <string name="reminder_sound_default">Default</string>
+    <string name="save">Save</string>
+    <string name="weekday_mon">Mon</string>
+    <string name="weekday_tue">Tue</string>
+    <string name="weekday_wed">Wed</string>
+    <string name="weekday_thu">Thu</string>
+    <string name="weekday_fri">Fri</string>
+    <string name="weekday_sat">Sat</string>
+    <string name="weekday_sun">Sun</string>
+    <string name="select_at_least_one_day">Select at least one day</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Details</string>
+    <string name="detail_section_stats">Stats</string>
+    <string name="detail_reminder_at">Reminder: %1$s</string>
+    <string name="detail_reminder_off">Reminder off</string>
+    <string name="current_streak">Current streak</string>
+    <string name="longest_streak">Longest streak</string>
+    <string name="rate_7_days">Last 7 days</string>
+    <string name="rate_30_days">Last 30 days</string>
+    <string name="calendar_title">Calendar</string>
+    <string name="completion_rate">%1$d%%</string>
+    <string name="previous_month">Previous month</string>
+    <string name="next_month">Next month</string>
+    <string name="detail_streak_empty">No streak yet. Complete today to start one.</string>
+    <string name="detail_calendar_empty">No completed days this month.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_account">Account</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_section_support">Support</string>
+    <string name="settings_sign_in_google">Sign in with Google</string>
+    <string name="settings_sign_in_body">Optional backup and sync across devices</string>
+    <string name="settings_add_google_account">No Google account on this device. The add-account screen opened; sign in again after adding one.</string>
+    <string name="settings_sign_out">Sign out</string>
+    <string name="settings_signed_in_as">Signed in: %1$s</string>
+    <string name="settings_sync_idle">Waiting to sync</string>
+    <string name="settings_sync_syncing">Syncing…</string>
+    <string name="settings_sync_success">Sync complete</string>
+    <string name="settings_sync_error">Sync error: %1$s</string>
+    <!-- default_web_client_id: provided at build time by google-services plugin from local google-services.json (gitignored). -->
+    <string name="settings_theme_subtitle">App color theme</string>
+    <string name="language_title">Language</string>
+    <string name="settings_language_subtitle">App language</string>
+    <string name="language_system">System</string>
+    <string name="language_turkish">Türkçe</string>
+    <string name="language_english">English</string>
+    <string name="language_switch_tr">TR</string>
+    <string name="language_switch_en">EN</string>
+    <string name="language_switch_tr_cd">Switch to Turkish</string>
+    <string name="language_switch_en_cd">Switch to English</string>
+    <string name="settings_first_day_subtitle">Calendar and weekly view</string>
+    <string name="settings_open_system_notifications">System notification settings</string>
+    <string name="settings_open_system_notifications_body">Manage app notifications in Android settings</string>
+    <string name="settings_exact_alarm_title">Exact alarms</string>
+    <string name="settings_pick_time_subtitle">Tap to pick a time</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_section_legal">Legal</string>
+    <string name="settings_privacy_title">Privacy Policy</string>
+    <string name="settings_privacy_policy_body">Data storage, cloud sync, and ads</string>
+    <string name="settings_terms_title">Terms of Service</string>
+    <string name="settings_terms_body">App terms of use and responsibilities</string>
+
+    <!-- Legal -->
+    <string name="legal_privacy_title">Privacy Policy</string>
+    <string name="legal_terms_title">Terms of Service</string>
+    <string name="legal_last_updated">Last updated: %1$s</string>
+    <string name="legal_last_updated_date">December 17, 2026</string>
+    <string name="legal_open_in_browser">Open in browser</string>
+    <string name="legal_open_public_page">Open the public web page</string>
+    <string name="legal_no_browser_app">No web browser found</string>
+    <string name="legal_onboarding_prefix">By continuing, you can review the legal documents:</string>
+    <string name="legal_privacy_intro">Habit Tracker works offline by default. This policy explains how your data is stored in the app, optional cloud sync, and advertising services.</string>
+    <string name="legal_privacy_s1_title">1. Data Stored Locally on Device</string>
+    <string name="legal_privacy_s1_body">You can use the app without creating an account. Habit names, colors and icons, scheduled days, reminder settings, daily completion history, streak/trophy/token state, and preferences such as theme are stored only on your device. If automatic backup is enabled on your Android device, the system may use its own backup mechanism.</string>
+    <string name="legal_privacy_s2_title">2. Optional Google Sign-In and Cloud Sync</string>
+    <string name="legal_privacy_s2_body">If you sign in with Google from Settings or first launch, your basic account details (account ID, name, and email) are used only to sign in and show your account. Your habits, completion logs, trophy/token state, and preferences are stored in Google cloud infrastructure in a private user space that belongs only to you. When you sign out, cloud sync stops and your local data on the device is kept.</string>
+    <string name="legal_privacy_s3_title">3. Ads (Google AdMob)</string>
+    <string name="legal_privacy_s3_body">To keep the app free, limited daily Google AdMob app-open and streak-rescue interstitial ads may be shown. Google AdMob may process an advertising ID, IP address, device information, and ad interactions for ad delivery, frequency control, and measurement under the Google Privacy Policy. You can manage ad personalization in Android Settings → Google → Ads.</string>
+    <string name="legal_privacy_s4_title">4. Notifications and Local Alarms</string>
+    <string name="legal_privacy_s4_body">Habit reminders and evening streak alerts are scheduled only on the device with local notification and timed alarm permissions. No external push notification server is used.</string>
+    <string name="legal_privacy_s5_title">5. Data Sharing, Deletion, and Children\'s Privacy</string>
+    <string name="legal_privacy_s5_body">Your personal data is not sold or rented. You can delete local data at any time from the app or by uninstalling it. For cloud data deletion and privacy requests, use the developer contact channel on the app\'s Google Play store page. The app is not directed at children under 13.</string>
+
+    <string name="legal_terms_intro">By downloading or using Habit Tracker, you agree to the following Terms of Service.</string>
+    <string name="legal_terms_s1_title">1. Scope of Service</string>
+    <string name="legal_terms_s1_body">Habit Tracker is a personal productivity app for creating habits, daily check-ins, streak and stats tracking, local reminders, streak-rescue mini games/tokens, and optional cloud backup.</string>
+    <string name="legal_terms_s2_title">2. Account and Data Responsibility</string>
+    <string name="legal_terms_s2_body">You can use the app without an account. If you sign in with Google, you are responsible for account security. For local-only use, the developer is not responsible for data loss caused by a factory reset or uninstalling the app.</string>
+    <string name="legal_terms_s3_title">3. In-App Tokens and Trophies</string>
+    <string name="legal_terms_s3_body">Earned trophies and streak-rescue tokens are virtual items for gamification only. They have no monetary value, cannot be cashed out, and cannot be transferred to other users.</string>
+    <string name="legal_terms_s4_title">4. Acceptable Use and Third-Party Services</string>
+    <string name="legal_terms_s4_body">You agree to use the app only for lawful personal purposes and not to abuse cloud or advertising infrastructure. Optional cloud sync runs on Google cloud services, and ads run through Google AdMob, subject to Google\'s terms.</string>
+    <string name="legal_terms_s5_title">5. Disclaimer and Limitation of Liability</string>
+    <string name="legal_terms_s5_body">The app is provided as is. Reminder delivery depends on Android permissions and battery optimization. The app is not medical, psychological, or professional health advice.</string>
+    <string name="legal_terms_s6_title">6. Changes and Support</string>
+    <string name="legal_terms_s6_body">Terms and features may be updated from time to time. The current text is always published on the public web page and in the app. For questions, use the developer contact channel on the app\'s Google Play store page.</string>
+    <string name="theme_title">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="first_day_of_week">First day of week</string>
+    <string name="first_day_monday">Monday</string>
+    <string name="first_day_sunday">Sunday</string>
+    <string name="notifications_title">Notification permission</string>
+    <string name="notifications_permission_needed">Notification permission is required for reminders.</string>
+    <string name="notifications_permission_granted">Notification permission granted.</string>
+    <string name="request_permission">Allow</string>
+    <string name="streak_evening_title">Evening streak alert</string>
+    <string name="streak_evening_body">Evening reminder for habits that still have a streak and are not completed today.</string>
+    <string name="streak_evening_enabled">Enable evening alert</string>
+    <string name="streak_evening_time_label">Time: %1$s</string>
+    <string name="streak_evening_save_time">Save time</string>
+    <string name="streak_evening_channel_name">Streak alerts</string>
+    <string name="streak_evening_channel_desc">End-of-day reminders to keep your streak</string>
+    <string name="streak_evening_notification_title">Your streak is at risk</string>
+    <string name="streak_evening_notification_body">Complete today: %1$s</string>
+    <string name="streak_evening_notification_more"> and %1$d more</string>
+    <string name="exact_alarm_needed">Exact alarm permission is required for on-time reminders. Without it, notifications may be delayed or skipped.</string>
+    <string name="exact_alarm_granted">Exact alarm permission granted.</string>
+    <string name="request_exact_alarm">Enable alarm permission</string>
+    <string name="about_body">Data is stored on this device by default. If you sign in with Google, it is backed up and synced to the cloud.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Habit reminders</string>
+    <string name="notification_channel_desc">Reminders at the times you scheduled</string>
+    <string name="reminder_notification_title">Habit time</string>
+    <string name="reminder_notification_body">%1$s — ready for today?</string>
+
+    <!-- Trophies -->
+    <string name="achievements_title">Achievements</string>
+    <string name="achievements_open">Achievements</string>
+    <string name="achievements_global">Overall trophies</string>
+    <string name="trophy_celebration_eyebrow">You earned a trophy!</string>
+    <string name="trophy_celebration_dismiss">Tap to continue</string>
+    <string name="trophy_celebration_continue">Nice!</string>
+    <string name="trophy_replay_hint">Watch celebration</string>
+    <string name="achievements_progress_label">Progress</string>
+    <string name="achievements_progress_value">%1$d / %2$d</string>
+    <string name="tokens_label">Tokens</string>
+    <string name="trophy_first_check_in">First step</string>
+    <string name="trophy_first_check_in_locked">Mark your first completion</string>
+    <string name="trophy_first_check_in_unlocked">Your first completion was saved</string>
+    <string name="trophy_five_habits">Collection</string>
+    <string name="trophy_five_habits_locked">Create 5 habits</string>
+    <string name="trophy_five_habits_unlocked">You created 5 habits</string>
+    <string name="trophy_ten_habits">Collection+</string>
+    <string name="trophy_ten_habits_locked">Create 10 habits</string>
+    <string name="trophy_ten_habits_unlocked">You created 10 habits</string>
+    <string name="trophy_perfect_day">Perfect day</string>
+    <string name="trophy_perfect_day_locked">Complete every scheduled habit in one day</string>
+    <string name="trophy_perfect_day_unlocked">You finished every scheduled habit in a day</string>
+    <string name="trophy_double_perfect">Double perfect</string>
+    <string name="trophy_double_perfect_locked">Have a perfect day on two separate days</string>
+    <string name="trophy_double_perfect_unlocked">You completed two perfect days</string>
+    <string name="trophy_three_in_one_day">Early bird</string>
+    <string name="trophy_three_in_one_day_locked">Complete 3 habits on the same day</string>
+    <string name="trophy_three_in_one_day_unlocked">You finished 3 habits on the same day</string>
+    <string name="trophy_active_days_7">Consistency (7)</string>
+    <string name="trophy_active_days_7_locked">Check in on 7 different days</string>
+    <string name="trophy_active_days_7_unlocked">You checked in on 7 different days</string>
+    <string name="trophy_active_days_30">Consistency (30)</string>
+    <string name="trophy_active_days_30_locked">Check in on 30 different days</string>
+    <string name="trophy_active_days_30_unlocked">You checked in on 30 different days</string>
+    <string name="trophy_weekly_champion">Weekly champion</string>
+    <string name="trophy_weekly_champion_locked">Complete at least one habit for 7 days in a row</string>
+    <string name="trophy_weekly_champion_unlocked">You stayed active for 7 days in a row</string>
+    <string name="trophy_unlocked">Unlocked</string>
+    <string name="trophy_locked">Locked</string>
+    <string name="streak_goals_title">Streak goals</string>
+    <string name="streak_goal_all_done">All streak goals unlocked</string>
+    <string name="streak_goal_locked">Reach a %1$d-day streak</string>
+    <string name="snackbar_trophy_first_check_in">First step trophy unlocked</string>
+    <string name="snackbar_trophy_five_habits">5-habit trophy unlocked</string>
+    <string name="snackbar_trophy_ten_habits">10-habit trophy unlocked</string>
+    <string name="snackbar_trophy_perfect_day">Perfect day trophy unlocked</string>
+    <string name="snackbar_trophy_double_perfect">Double perfect trophy unlocked</string>
+    <string name="snackbar_trophy_three_in_one_day">Early bird trophy unlocked</string>
+    <string name="snackbar_trophy_active_days_7">7-day consistency trophy unlocked</string>
+    <string name="snackbar_trophy_active_days_30">30-day consistency trophy unlocked</string>
+    <string name="snackbar_trophy_weekly_champion">Weekly champion trophy unlocked</string>
+    <string name="tokens_balance">Tokens: %1$d</string>
+    <string name="rescue_title">Rescue streak</string>
+    <string name="rescue_gap_body">You missed %1$d scheduled days. Win the games or spend tokens to restore the streak.</string>
+    <string name="rescue_tokens_balance">Token balance: %1$d</string>
+    <string name="rescue_play_games">Play %1$d mini games</string>
+    <string name="rescue_spend_tokens">Spend %1$d tokens</string>
+    <string name="rescue_tokens_insufficient">Not enough tokens</string>
+    <string name="rescue_game_progress">Game %1$d / %2$d</string>
+    <string name="rescue_game_failed">Game failed. Session reset.</string>
+    <string name="rescue_success">Streak rescued</string>
+    <string name="rescue_unavailable">Rescue is not available right now</string>
+    <string name="rescue_tier_easy">Level: Easy</string>
+    <string name="rescue_tier_medium">Level: Medium</string>
+    <string name="rescue_tier_hard">Level: Hard</string>
+    <string name="rescue_game_rhythm">Rhythm — repeat the sequence</string>
+    <string name="rescue_game_memory">Memory — repeat the lit cells</string>
+    <string name="rescue_game_swipe">Swipe — repeat the directions</string>
+    <string name="rescue_game_repeat">Repeat now</string>
+    <string name="rescue_game_swipe_now">Swipe now</string>
+    <string name="rescue_game_swipe_progress">%1$d / %2$d</string>
+    <string name="rescue_swipe_up">Up</string>
+    <string name="rescue_swipe_down">Down</string>
+    <string name="rescue_swipe_left">Left</string>
+    <string name="rescue_swipe_right">Right</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_page1_title">Track every day with ease</string>
+    <string name="onboarding_page1_body">Check off habits, see today\'s progress at a glance, and keep growing in small steps.</string>
+    <string name="onboarding_page2_title">Protect your streak and find your rhythm</string>
+    <string name="onboarding_page2_body">Reminders and the evening alert help you stay consistent without losing your streak.</string>
+    <string name="onboarding_page3_title">Back up to the cloud if you want</string>
+    <string name="onboarding_page3_body">Sign in with Google to enable sync across devices, or start now without an account.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_prev">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_continue_without_account">Continue without an account</string>
+    <string name="onboarding_sign_in_google">Sign in with Google</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="error_generic">Something went wrong</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Main mint-to-emerald diagonal gradient -->
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#28D9A7"
+                    android:offset="0.0" />
+                <item
+                    android:color="#12B886"
+                    android:offset="0.52" />
+                <item
+                    android:color="#098763"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Soft pastel morning glow (top-left) -->
+    <path
+        android:fillAlpha="0.24"
+        android:fillColor="#A7F7DC"
+        android:pathData="M0,0 L68,0 C60,26 36,48 0,56 Z" />
+
+    <!-- Subtle deeper organic wave (bottom-right) -->
+    <path
+        android:fillAlpha="0.26"
+        android:fillColor="#065C43"
+        android:pathData="M108,46 C86,58 68,80 54,108 L108,108 Z" />
+</vector>

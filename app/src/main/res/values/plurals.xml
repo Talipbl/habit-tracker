@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="streak_goal_day">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="streak_goal_next">
+        <item quantity="one">Next goal: %d day</item>
+        <item quantity="other">Next goal: %d days</item>
+    </plurals>
+    <plurals name="rescue_cta">
+        <item quantity="one">Rescue streak (%d day)</item>
+        <item quantity="other">Rescue streak (%d days)</item>
+    </plurals>
+</resources>

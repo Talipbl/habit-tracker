@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft ambient drop shadow beneath the card -->
+    <path
+        android:fillAlpha="0.18"
+        android:fillColor="#043D2C"
+        android:pathData="M41,30 L63,30 C70.18,30 76,35.82 76,43 L76,65 C76,72.18 70.18,78 63,78 L41,78 C33.82,78 28,72.18 28,65 L28,43 C28,35.82 33.82,30 41,30 Z" />
+
+    <!-- Clean editorial white rounded tile (matching onboarding cards) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,28 L63,28 C70.18,28 76,33.82 76,41 L76,63 C76,70.18 70.18,76 63,76 L41,76 C33.82,76 28,70.18 28,63 L28,41 C28,33.82 33.82,28 41,28 Z" />
+
+    <!-- Subtle pale mint inner wash at bottom of tile -->
+    <path
+        android:fillColor="#ECFAF4"
+        android:pathData="M28,58 C39,52.5 59,54.5 76,60.5 L76,63 C76,70.18 70.18,76 63,76 L41,76 C33.82,76 28,70.18 28,63 Z" />
+
+    <!-- Sprouting plant: stem -->
+    <path
+        android:fillColor="#0B8F6A"
+        android:pathData="M50.3,51.5 L53.7,51.5 L53.7,67.5 C53.7,68.4 52.9,69.2 52.0,69.2 C51.1,69.2 50.3,68.4 50.3,67.5 Z" />
+
+    <!-- Left leaf (fresh mint gradient) -->
+    <path android:pathData="M51.8,56.5 C41.2,56.5 34.2,48.8 34.2,39.2 C44.6,39.2 51.8,45.8 51.8,56.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="51.8"
+                android:endY="56.5"
+                android:startX="34.2"
+                android:startY="39.2"
+                android:type="linear">
+                <item
+                    android:color="#30D9A7"
+                    android:offset="0.0" />
+                <item
+                    android:color="#12B886"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left leaf subtle vein highlight -->
+    <path
+        android:pathData="M38.6,43.5 C43.0,46.2 47.2,50.2 50.4,54.8"
+        android:strokeAlpha="0.45"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+
+    <!-- Right leaf (richer emerald gradient) -->
+    <path android:pathData="M52.2,53.8 C52.2,42.5 60.0,35.2 70.2,35.6 C70.2,46.0 62.8,53.8 52.2,53.8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="52.2"
+                android:endY="53.8"
+                android:startX="70.2"
+                android:startY="35.6"
+                android:type="linear">
+                <item
+                    android:color="#19C491"
+                    android:offset="0.0" />
+                <item
+                    android:color="#0A8562"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right leaf subtle vein highlight -->
+    <path
+        android:pathData="M65.6,39.8 C61.0,42.8 56.5,47.2 53.5,52.0"
+        android:strokeAlpha="0.38"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.5" />
+
+    <!-- Warm amber sparkle (echoing onboarding celebration stars) -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M43.5,32.5 L44.4,35.0 L46.9,35.9 L44.4,36.8 L43.5,39.3 L42.6,36.8 L40.1,35.9 L42.6,35.0 Z" />
+
+    <!-- Overlapping warm coral streak/check badge (bottom-right, centered at 68,67, r=11.5) -->
+    <!-- Soft shadow under badge -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#7A1F1F"
+        android:pathData="M68,57.2 A11.3,11.3 0 1,1 67.99,57.2 Z" />
+
+    <!-- Crisp white separation ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M68,55.5 A11.5,11.5 0 1,1 67.99,55.5 Z" />
+
+    <!-- Warm coral-to-orange badge fill -->
+    <path android:pathData="M68,57.5 A9.5,9.5 0 1,1 67.99,57.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="76"
+                android:endY="75"
+                android:startX="60"
+                android:startY="59"
+                android:type="linear">
+                <item
+                    android:color="#FF8F5E"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF5E62"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Bold rounded white checkmark -->
+    <path
+        android:pathData="M63.8,67.3 L66.8,70.3 L72.8,64.1"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+</vector>

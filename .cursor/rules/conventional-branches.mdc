@@ -1,0 +1,42 @@
+---
+description: Conventional Branch kuralları (dal adlandırma)
+alwaysApply: true
+---
+
+# Conventional Branch
+
+Format: `feature/<short-name>` · `fix/<short-name>` · `chore/<short-name>` — ayrıntı: `docs/git.md`.
+
+Kısa ad: küçük harf, kelimeler `-` ile. `main` korunur; bir dal ≈ bir amaç; bitince PR → `main`.
+Spec numarası varsa `feature/<spec-no>-<short-name>` kullanılabilir.
+
+## İzinli type’lar
+
+| type | Ne zaman |
+|------|----------|
+| `feature` | Yeni özellik |
+| `fix` | Hata düzeltme |
+| `hotfix` | `main` üzerindeki acil üretim düzeltmesi |
+| `release` | Sürüm hazırlığı |
+| `chore` | Bakım, tooling |
+| `docs` | Sadece doküman |
+| `refactor` | Davranış değişmeyen yapı |
+| `trivial` | Küçük, dar düzeltme (PR ile) |
+
+## Örnekler
+
+```text
+feature/0001-today-progress
+fix/reminder-reschedule
+chore/gradle-wrapper
+trivial/typo-settings-label
+```
+
+## Yapma
+
+```text
+❌ Feature/TodayProgress
+❌ my-branch
+❌ fix
+❌ feature/today_progress_and_widget_and_export
+```
